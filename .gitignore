@@ -1,0 +1,392 @@
+
+# ==================================================
+# JAVA + SPRING BOOT + REACT + VITE
+# Root .gitignore
+# ==================================================
+
+
+# ==================================================
+# 1. OPERATING SYSTEM
+# ==================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.VolumeIcon.icns
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+
+# ==================================================
+# 2. IDE / CODE EDITORS
+# ==================================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+bin/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# JetBrains Fleet
+.fleet/
+
+# Sublime Text
+*.sublime-workspace
+
+# Vim / Emacs
+*.swp
+*.swo
+*.swn
+*~
+\#*\#
+
+
+# ==================================================
+# 3. JAVA
+# ==================================================
+
+# Compiled Java files
+*.class
+
+# Java archives
+*.jar
+*.war
+*.ear
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# Java temporary files
+*.jfr
+*.hprof
+
+# Generated documentation
+javadoc/
+
+# Annotation processor output
+generated-sources/
+generated-test-sources/
+
+
+# ==================================================
+# 4. MAVEN
+# ==================================================
+
+# Maven build output
+**/target/
+
+# Maven wrapper:
+# Keep mvnw, mvnw.cmd and .mvn/wrapper files committed.
+# Do not ignore Maven wrapper configuration.
+
+# Maven release / temporary files
+release.properties
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+pom.xml.tag
+pom.xml.branch
+pom.xml.versionsBackup
+
+
+# ==================================================
+# 5. GRADLE (IF USED IN THE FUTURE)
+# ==================================================
+
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+
+# ==================================================
+# 6. NODE.JS / NPM / YARN / PNPM
+# ==================================================
+
+# Installed dependencies
+node_modules/
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Package manager caches
+.npm/
+.yarn/cache/
+.yarn/unplugged/
+.pnpm-store/
+
+# Yarn generated files
+.yarn/*
+!.yarn/patches/
+!.yarn/plugins/
+!.yarn/releases/
+!.yarn/sdks/
+!.yarn/versions/
+
+# Node diagnostic reports
+report.*.json
+*.heapprofile
+
+# Node temporary files
+.nyc_output/
+
+
+# ==================================================
+# 7. REACT / VITE / FRONTEND BUILD
+# ==================================================
+
+# Vite
+**/dist/
+**/.vite/
+**/vite.svg.timestamp-*
+
+# React build output
+build/
+
+# Framework generated folders (future compatibility)
+.next/
+.nuxt/
+.svelte-kit/
+.angular/
+.parcel-cache/
+.turbo/
+.vercel/
+.netlify/
+
+# Storybook generated output
+storybook-static/
+
+# TypeScript generated build info (if adopted later)
+*.tsbuildinfo
+
+
+# ==================================================
+# 8. ENVIRONMENT VARIABLES / SECRETS
+# ==================================================
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Local configuration
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+
+# Credentials
+credentials.json
+service-account.json
+secrets.json
+secrets/
+private/
+.local/
+
+
+# ==================================================
+# 9. DATABASE / LOCAL DATA
+# ==================================================
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Database backups
+*.sql.bak
+*.dump
+*.backup
+
+# H2 local database files
+*.mv.db
+*.trace.db
+
+# Database client files
+*.db-journal
+*.db-wal
+*.db-shm
+
+
+# ==================================================
+# 10. LOGS
+# ==================================================
+
+*.log
+logs/
+log/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+
+# ==================================================
+# 11. TEST / COVERAGE / REPORTS
+# ==================================================
+
+# Java test reports
+**/surefire-reports/
+**/failsafe-reports/
+
+# JaCoCo
+**/jacoco.exec
+**/jacoco/
+**/site/jacoco/
+
+# Java test output
+**/test-output/
+
+# JavaScript coverage
+coverage/
+.nyc_output/
+
+# Test runner cache
+.jest/
+.vitest/
+
+
+# ==================================================
+# 12. TEMPORARY / BACKUP FILES
+# ==================================================
+
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*.cache
+
+# Temporary directories
+tmp/
+temp/
+.cache/
+
+
+# ==================================================
+# 13. GENERATED API / DOCUMENTATION
+# ==================================================
+
+# Generated API documentation
+api-docs-generated/
+openapi-generated/
+
+# Generated code
+generated/
+!src/main/java/**/generated/
+!src/test/java/**/generated/
+
+
+# ==================================================
+# 14. DOCKER / CONTAINER LOCAL DATA
+# ==================================================
+
+# Local Docker volumes
+.docker-data/
+docker-data/
+
+# Local container overrides
+docker-compose.override.yml
+
+
+# ==================================================
+# 15. CLOUD / DEPLOYMENT LOCAL FILES
+# ==================================================
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Serverless
+.serverless/
+
+# Firebase local cache
+.firebase/
+
+# Local deployment environment
+.env.production.local
+.env.development.local
+.env.test.local
+.env.local
+
+
+# ==================================================
+# 16. EDITOR / TOOL TEMPORARY FILES
+# ==================================================
+
+*.code-workspace
+*.sublime-workspace
+*.sublime-project
+*.pid
+*.seed
+*.pid.lock
+
+
+# ==================================================
+# END OF FILE
+# ==================================================
